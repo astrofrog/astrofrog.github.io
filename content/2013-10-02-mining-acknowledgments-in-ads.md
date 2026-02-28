@@ -48,7 +48,7 @@ Let's start off by looking at how often [ADS](http://adsabs.harvard.edu/)
 itself is acknowledged. The suggested acknowledgment phrase includes
 *Astrophysics Data System*, so we will search for that:
 
-![ADS]({filename}/images/mining_ack/ads_final.png)
+![ADS]({static}/images/mining_ack/ads_final.png)
 
 This shows that more and more people are acknowledging ADS, but that even now
 this represents less than 1% of all papers! Of course, many people, myself
@@ -61,7 +61,7 @@ Let's move on to common online databases, such as
 [Vizier](http://vizier.u-strasbg.fr/viz-bin/VizieR), and
 [NED](http://ned.ipac.caltech.edu):
 
-![online databases]({filename}/images/mining_ack/databases_final.png)
+![online databases]({static}/images/mining_ack/databases_final.png)
 
 I want you to take a look at the y scale. At most **0.17%** of refereed papers
 currently acknowledge using SIMBAD. Now I know there are quite a few theorists
@@ -73,7 +73,7 @@ sure the real value should be higher).
 
 Moving on to programming languages:
 
-![programming languages]({filename}/images/mining_ack/programming_final.png)
+![programming languages]({static}/images/mining_ack/programming_final.png)
 
 The fractions are even smaller than the online databases above, although in all
 fairness there is no requirement to acknowledge programming languages directly,
@@ -86,7 +86,7 @@ uptake of Python over the last few years is very encouraging!
 
 Finally, let's wrap up with a few common tools:
 
-![tools]({filename}/images/mining_ack/tools_final.png)
+![tools]({static}/images/mining_ack/tools_final.png)
 
 Again, the fractions are far too low compared to the real usage, but the trends
 are again very instructive. [IRAF](http://iraf.noao.edu/) and

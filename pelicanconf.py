@@ -41,8 +41,10 @@ THEME = os.path.join(os.path.abspath(os.path.dirname(__file__)), 'octopress-them
 
 MARKUP = ('md', 'ipynb')
 
-PLUGIN_PATH = os.path.join(os.path.abspath(os.path.dirname(__file__)), 'plugins')
-PLUGINS = ['summary', 'render_math']
+STATIC_PATHS = ['images']
+
+PLUGIN_PATHS = [os.path.join(os.path.abspath(os.path.dirname(__file__)), 'plugins')]
+PLUGINS = ['summary']
 
 SUMMARY_END_MARKER = '<!-- more -->'
 
